@@ -1,18 +1,21 @@
 # YouTube Analytics Dashboard
 
-Dashboard en React para consultar las estadísticas públicas de un canal de YouTube.
+Dashboard React para consultar métricas públicas de YouTube y guardar cada lectura y evento en MySQL con fecha y hora.
 
-## Requisitos
+## Preparar
 
-- Node.js y npm
-- Una API key de YouTube Data API v3
-- El ID del canal
+1. Ejecuta `server/schema.sql` en MySQL Workbench para crear la base y sus tablas.
+2. Completa `.env` con `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID` y los datos `DB_*`. Usa la clave solo en el servidor.
+3. Instala dependencias con `npm install`.
 
-## Iniciar
+## Ejecutar
 
-1. Copia `.env.example` como `.env` y completa `VITE_YOUTUBE_API_KEY` y `VITE_YOUTUBE_CHANNEL_ID`.
-2. Ejecuta `npm install`.
-3. Ejecuta `npm run dev` y abre la dirección que muestra la terminal.
+Abre dos terminales en esta carpeta:
+
+- Terminal 1: `npm run server`
+- Terminal 2: `npm run dev`
+
+Cada carga o refresco del dashboard registra una lectura, las métricas de videos disponibles y un evento timestamp en MySQL. El historial queda en `channel_readings`, `video_readings` y `system_events`.
 
 ## Integrantes
 
