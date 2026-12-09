@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "author": "Facundo Agustin Roman",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -19.2, "left": -129.56, "attrs": {} },
+    { "type": "board-ssd1306", "id": "oled1", "top": 70.34, "left": 105.83, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "oled1:VCC", "red", [ "v-48", "h278.4" ] ],
+    [ "esp:GND.2", "oled1:GND", "black", [ "v-28.8", "h172.8" ] ],
+    [ "esp:21", "oled1:SDA", "blue", [ "h0" ] ],
+    [ "esp:22", "oled1:SCL", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}

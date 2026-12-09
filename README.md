@@ -21,3 +21,8 @@ Cada carga o refresco del dashboard registra una lectura, las métricas de video
 
 - Facundo Roman
 - Nacho Paez
+
+## Persistencia del ESP32 simulado
+
+La guía para conectar las tramas JSON de Wokwi a MySQL está en [bridge/README.md](bridge/README.md).
+
